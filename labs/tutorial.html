@@ -95,7 +95,8 @@ body { display: flex; height: 100vh; font-family: -apple-system, BlinkMacSystemF
 // In WoD, the tutorial and OpenCode ports are mapped independently per student.
 // Keep the left panel on the same host and derive the OpenCode port from the
 // externally visible tutorial port (8080 -> 5178, offset 2902).
-const tutorialPort = 8080;
+const tutorialPort = Number(window.location.port || 8080);
+//const opencodePort = tutorialPort - 2902;
 const opencodePort = 5178;
 document.getElementById("opencode-frame").src =
   `http://${window.location.hostname}:${opencodePort}`;
