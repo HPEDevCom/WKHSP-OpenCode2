@@ -16,12 +16,12 @@ else
 fi
 
 # Start tutorial docs server (rendered markdown viewer)
-DOCS_PORT="${HTTPPORT2}"
+DOCS_PORT="8080"
 echo "[*] Starting tutorial docs server on port ${DOCS_PORT}..."
 python3 $WODSTUDDIR/$NB_USER/opencodelab/labs/docs-server.py > /tmp/docs-server.log 2>&1 &
 
 # Start OpenCode web UI
-OPENCODE_PORT="${HTTPPORT1}"
+OPENCODE_PORT="5178"
 echo "[*] Starting OpenCode web UI on port ${OPENCODE_PORT}..."
 OPENCODE_EXPERIMENTAL_HOT_RELOAD=true BROWSER=none opencode web --port "${OPENCODE_PORT}" --hostname 0.0.0.0 > /tmp/opencode-webui.log 2>&1 &
 WEBUI_PID=$!
