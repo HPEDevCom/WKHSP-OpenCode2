@@ -1,4 +1,4 @@
-# HPE HackShack -- OpenCode & AI Skills Tutorial
+# HPE HackShack -- AI 101: OpenCode and AI Skills
 
 Welcome to the OpenCode workshop!
 
