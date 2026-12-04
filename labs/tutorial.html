@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HackShack - OpenCode Tutorial</title>
+<title>HackShack - AI 201: OpenCode and Custom Agents</title>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -94,9 +94,9 @@ body { display: flex; height: 100vh; font-family: -apple-system, BlinkMacSystemF
 <script>
 // In WoD, the tutorial and OpenCode ports are mapped independently per student.
 // Keep the left panel on the same host and derive the OpenCode port from the
-// externally visible tutorial port (8090 -> 5188, offset 2902).
-const tutorialPort = Number(window.location.port || 8090);
-const opencodePort = tutorialPort - 2902;
+// externally visible tutorial port (8080 -> 5178, offset 2902).
+const tutorialPort = Number(window.location.port || 8080);
+const opencodePort = tutorialPort - 10;
 document.getElementById("opencode-frame").src =
   `http://${window.location.hostname}:${opencodePort}`;
 
