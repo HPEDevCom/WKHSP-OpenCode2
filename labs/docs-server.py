@@ -1,9 +1,22 @@
 #!/usr/bin/env python3
 """Minimal HTTP server: serves tutorial.html at / and lab docs at /docs/"""
 import http.server
+import os
 
-LABS_DIR = "/root/labs"
+LABS_DIR = os.path.join(
+    os.environ["WODSTUDDIR"],
+    os.environ["NB_USER"],
+    "opencodelab",
+    "labs"
+)
 PORT = 8080
+
+print(f"[DEBUG] WODSTUDDIR={os.environ['WODSTUDDIR']}")
+print(f"[DEBUG] NB_USER={os.environ['NB_USER']}")
+print(f"[DEBUG] LABS_DIR={LABS_DIR}")
+print(f"[DEBUG] Directory exists: {os.path.isdir(LABS_DIR)}")
+print(f"[DEBUG] tutorial.html exists: "
+      f"{os.path.isfile(os.path.join(LABS_DIR, 'tutorial.html'))}")
 
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
