@@ -6,7 +6,7 @@ import os
 LABS_DIR = os.path.join(
     os.environ["WODSTUDDIR"],
     os.environ["NB_USER"],
-    "opencodelab",
+    "opencodelab-adv",
     "labs"
 )
 PORT = 8080
