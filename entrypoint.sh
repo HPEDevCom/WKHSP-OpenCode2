@@ -18,7 +18,7 @@ fi
 # Start tutorial docs server (rendered markdown viewer)
 DOCS_PORT="8080"
 echo "[*] Starting tutorial docs server on port ${DOCS_PORT}..."
-python3 $WODSTUDDIR/$NB_USER/opencodelab/labs/docs-server.py > /tmp/docs-server.log 2>&1 &
+python3 $WODSTUDDIR/$NB_USER/opencodelab-adv/labs/docs-server.py > /tmp/docs-server.log 2>&1 &
 
 # Start OpenCode web UI
 OPENCODE_PORT="5178"
